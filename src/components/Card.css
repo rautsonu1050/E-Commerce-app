@@ -1,0 +1,117 @@
+.card {
+  position: relative;
+}
+
+.card-out-of-stock .card-img {
+  opacity: 0.65;
+}
+
+.stock-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #ef4444;
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  z-index: 1;
+}
+
+.card-fav-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  z-index: 1;
+  box-shadow: var(--shadow-sm);
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.card-fav-btn:hover {
+  transform: scale(1.08);
+  color: var(--text-danger);
+}
+
+.card-fav-btn.active {
+  color: var(--text-danger);
+  border-color: var(--text-danger);
+  background-color: var(--bg-danger-soft);
+}
+
+.bag {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-primary);
+}
+
+.bag:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.btn-add-cart,
+.btn-buy-now,
+.btn-wishlist-save {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--accent);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-add-cart {
+  background-color: var(--bg-surface);
+  color: var(--text-accent);
+}
+
+.btn-add-cart:hover {
+  background-color: var(--bg-accent-soft);
+}
+
+.btn-buy-now {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.btn-buy-now:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.btn-wishlist-save {
+  border-color: var(--text-danger);
+  background-color: var(--bg-danger-soft);
+  color: var(--text-danger);
+}
+
+.btn-wishlist-save:hover {
+  background-color: #e11d48;
+  border-color: #e11d48;
+  color: #ffffff;
+}

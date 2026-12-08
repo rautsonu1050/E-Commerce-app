@@ -1,0 +1,94 @@
+.top-sales-section {
+  margin-left: 20rem;
+  margin-right: 2rem;
+  margin-top: 2rem;
+}
+
+.top-sales-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.top-sales-carousel {
+  position: relative;
+}
+
+.top-sales-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 22px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.top-sales-nav-btn--prev {
+  left: 8px;
+}
+
+.top-sales-nav-btn--next {
+  right: 8px;
+}
+
+.top-sales-nav-btn:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+  transform: translateY(-50%) scale(1.06);
+}
+
+.top-sales-marquee {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: auto;
+  padding: 0 28px 6px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-color) transparent;
+}
+
+.top-sales-marquee::-webkit-scrollbar {
+  height: 6px;
+}
+
+.top-sales-marquee::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 999px;
+}
+
+.top-sales-marquee::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.top-sales-track {
+  display: flex;
+  width: max-content;
+}
+
+.top-sales-track .card {
+  flex: 0 0 230px;
+  margin: 12px;
+}
+
+@media (max-width: 900px) {
+  .top-sales-section {
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0 16px;
+  }
+}
